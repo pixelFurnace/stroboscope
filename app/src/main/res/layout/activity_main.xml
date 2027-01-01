@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="⚡ Стробоскоп"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="24dp"/>
+
+    <TextView
+        android:id="@+id/lblFreq"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Частота (мс между вспышками)"
+        app:layout_constraintTop_toBottomOf="@id/title"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="32dp"/>
+
+    <SeekBar
+        android:id="@+id/seekFreq"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:max="1000"
+        android:progress="190"
+        app:layout_constraintTop_toBottomOf="@id/lblFreq"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="8dp"/>
+
+    <TextView
+        android:id="@+id/txtFreq"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="200 мс"
+        app:layout_constraintTop_toBottomOf="@id/seekFreq"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <TextView
+        android:id="@+id/lblDur"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Длительность вспышки (мс)"
+        app:layout_constraintTop_toBottomOf="@id/txtFreq"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="24dp"/>
+
+    <SeekBar
+        android:id="@+id/seekDur"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:max="500"
+        android:progress="40"
+        app:layout_constraintTop_toBottomOf="@id/lblDur"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="8dp"/>
+
+    <TextView
+        android:id="@+id/txtDur"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="50 мс"
+        app:layout_constraintTop_toBottomOf="@id/seekDur"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <Button
+        android:id="@+id/btnStart"
+        android:layout_width="0dp"
+        android:layout_height="60dp"
+        android:text="СТАРТ"
+        android:textSize="18sp"
+        app:layout_constraintTop_toBottomOf="@id/txtDur"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="40dp"/>
+
+    <Button
+        android:id="@+id/btnSOS"
+        android:layout_width="0dp"
+        android:layout_height="60dp"
+        android:text="SOS"
+        android:textSize="18sp"
+        app:layout_constraintTop_toBottomOf="@id/btnStart"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="12dp"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
